@@ -17,3 +17,170 @@ html{scroll-padding-top:84px}body{background:#101827;color:#f2f4fb;background-im
   object-fit: cover;
   object-position: center 20%;
 }
+/* ===== HERO SPACING FIX ===== */
+
+/* Reduce the empty space above Hey There */
+.hero-compact {
+  min-height: auto !important;
+  padding-top: 8px !important;
+}
+
+.hero-compact .hero-grid {
+  padding-top: 8px !important;
+  padding-bottom: 20px !important;
+}
+
+/* Move portrait slightly upward without changing the ring */
+.hero-compact .portrait-stage {
+  transform: translateY(-35px);
+}
+
+/* Keep hero content compact */
+.hero-compact .hero-copy .eyebrow {
+  margin-top: 0 !important;
+}
+
+/* Mobile spacing fix */
+@media (max-width: 760px) {
+  .hero-compact {
+    padding-top: 5px !important;
+  }
+
+  .hero-compact .hero-grid {
+    padding-top: 12px !important;
+    padding-bottom: 10px !important;
+    gap: 5px !important;
+  }
+
+  .hero-compact .portrait-stage {
+    transform: translateY(-25px);
+    margin-top: 0 !important;
+  }
+}
+
+
+/* ===== BEYOND THE SCREEN — EDITORIAL LAYOUT ===== */
+
+.beyond-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 75px;
+  padding-top: 48px;
+  align-items: start;
+}
+
+.beyond-intro {
+  max-width: 440px;
+}
+
+.beyond-intro .eyebrow {
+  font: 9px 'DM Mono';
+  letter-spacing: 1.5px;
+  color: #69c6ee;
+  margin: 0 0 22px;
+}
+
+.beyond-intro h2 {
+  font-size: clamp(43px, 5vw, 62px);
+  line-height: 1.12;
+  letter-spacing: -3px;
+  margin: 0 0 26px;
+}
+
+.beyond-intro h2 em {
+  color: #cf68d4;
+}
+
+.beyond-intro .lead {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.9;
+  color: #eef2fa;
+  max-width: 370px;
+}
+
+.beyond-description {
+  font-size: 12px;
+  line-height: 2;
+  color: #aeb9ca;
+  max-width: 390px;
+  margin-top: 18px;
+}
+
+.beyond-signature {
+  display: inline-block;
+  margin-top: 28px;
+  padding-top: 12px;
+  border-top: 1px solid #ffffff25;
+  font: 9px 'DM Mono';
+  letter-spacing: 1.2px;
+  color: #69c6ee;
+}
+
+.beyond-content article {
+  display: grid;
+  grid-template-columns: 115px minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+  padding: 25px 0;
+}
+
+.beyond-content article:first-child {
+  padding-top: 5px;
+}
+
+.beyond-content article:nth-child(2) {
+  margin-left: 25px;
+}
+
+.beyond-content article:nth-child(3) {
+  margin-left: 50px;
+}
+
+.beyond-content article small {
+  font: 9px/1.8 'DM Mono';
+  letter-spacing: 0.7px;
+  color: #cf68d4;
+}
+
+.beyond-content article h3 {
+  font-size: 18px;
+  line-height: 1.45;
+  letter-spacing: -0.3px;
+  color: #eef2fa;
+  margin: 0 0 10px;
+}
+
+.beyond-content article p {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #aeb9ca;
+  margin: 0;
+  max-width: 420px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 760px) {
+  .beyond-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-top: 34px;
+  }
+
+  .beyond-intro h2 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+
+  .beyond-content article {
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 15px;
+    margin-left: 0 !important;
+    padding: 22px 0;
+  }
+
+  .beyond-content article h3 {
+    font-size: 16px;
+  }
+}
